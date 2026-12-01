@@ -9,7 +9,7 @@ My name is Nol, and I am the creator and copyright holder of Nol'sGames Universa
 
 ## Languages
 ![Skills](https://skillicons.dev/icons?i=html,css,js)
-<image src="https://skillicons.dev/icons?i=html,css,js"></image>
+
 ## GitHub Stats
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=PizzaGamingYT&theme=dark)
 
