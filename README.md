@@ -11,4 +11,8 @@ My name is Nol, and I am the creator and copyright holder of Nol'sGames Universa
 ![Skills](https://skillicons.dev/icons?i=html,css,js)
 
 ## GitHub Stats
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=PizzaGamingYT)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=PizzaGamingYT&theme=transparent)
+
+<br>
+
+Thanks to [@willfreyman]() for the Markdown user profile.
