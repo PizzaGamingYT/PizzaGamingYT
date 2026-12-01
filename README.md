@@ -15,4 +15,4 @@ My name is Nol, and I am the creator and copyright holder of Nol'sGames Universa
 
 <br>
 
-Thanks to [@willfreyman]() for the Markdown user profile.
+Thanks to [@willfreyman](https://github.com/willfreyman) for the Markdown user profile.
