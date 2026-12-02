@@ -12,7 +12,7 @@ My name is Nol, and I am the creator and copyright holder of Nol'sGames Universa
 - Dealing with User Complaints 
 
 ## Languages
-![Skills](https://skillicons.dev/icons?i=html,css,js)
+![Skills](https://skillicons.dev/icons?i=html,css,js,nodejs,bash,git,github)
 
 ## GitHub Stats
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=PizzaGamingYT&theme=dark)
